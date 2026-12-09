@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T11:43:56.328Z",
+  "updatedAt": "2026-12-09T16:20:20.518Z",
   "total": 24,
   "provider": "infinitebacklog",
   "accountRef": "nullvert",
@@ -346,7 +346,7 @@
       "price": "$29.99",
       "discount": 0,
       "isFree": false,
-      "_fetchedAt": "2026-12-05T11:43:54.494Z"
+      "_fetchedAt": "2026-12-09T16:20:18.454Z"
     },
     {
       "id": "steam_322500",
@@ -368,7 +368,7 @@
       "price": "$24.99",
       "discount": 0,
       "isFree": false,
-      "_fetchedAt": "2026-12-05T11:43:54.517Z"
+      "_fetchedAt": "2026-12-09T16:20:18.405Z"
     },
     {
       "id": "steam_557340",
@@ -390,7 +390,7 @@
       "price": "$19.99",
       "discount": 0,
       "isFree": false,
-      "_fetchedAt": "2026-12-05T11:43:54.872Z"
+      "_fetchedAt": "2026-12-09T16:20:18.876Z"
     },
     {
       "id": "steam_601150",
@@ -411,7 +411,7 @@
       "price": "$29.99",
       "discount": 0,
       "isFree": false,
-      "_fetchedAt": "2026-12-05T11:43:54.940Z"
+      "_fetchedAt": "2026-12-09T16:20:18.896Z"
     },
     {
       "id": "steam_690040",
@@ -433,7 +433,7 @@
       "price": "$24.99",
       "discount": 0,
       "isFree": false,
-      "_fetchedAt": "2026-12-05T11:43:55.308Z"
+      "_fetchedAt": "2026-12-09T16:20:19.288Z"
     },
     {
       "id": "steam_1029690",
@@ -455,7 +455,7 @@
       "price": "$49.99",
       "discount": 0,
       "isFree": false,
-      "_fetchedAt": "2026-12-05T11:43:55.308Z"
+      "_fetchedAt": "2026-12-09T16:20:19.321Z"
     },
     {
       "id": "steam_1091500",
@@ -476,7 +476,7 @@
       "price": "$17.99",
       "discount": 70,
       "isFree": false,
-      "_fetchedAt": "2026-12-05T11:43:55.634Z"
+      "_fetchedAt": "2026-12-09T16:20:19.780Z"
     },
     {
       "id": "steam_2483190",
@@ -499,7 +499,7 @@
       "price": "$69.99",
       "discount": 0,
       "isFree": false,
-      "_fetchedAt": "2026-12-05T11:43:55.700Z"
+      "_fetchedAt": "2026-12-09T16:20:19.751Z"
     }
   ]
 }
