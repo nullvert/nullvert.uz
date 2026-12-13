@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T16:20:20.518Z",
+  "updatedAt": "2026-12-13T17:22:06.734Z",
   "total": 24,
   "provider": "infinitebacklog",
   "accountRef": "nullvert",
@@ -55,7 +55,7 @@
       "link": "https://infinitebacklog.net/games/wuthering-waves",
       "status": "playing",
       "rating": 8,
-      "hours": 133,
+      "hours": 134,
       "platform": "PC",
       "year": "2024",
       "genres": [
@@ -346,7 +346,7 @@
       "price": "$29.99",
       "discount": 0,
       "isFree": false,
-      "_fetchedAt": "2026-12-09T16:20:18.454Z"
+      "_fetchedAt": "2026-12-13T17:22:04.548Z"
     },
     {
       "id": "steam_322500",
@@ -368,7 +368,7 @@
       "price": "$24.99",
       "discount": 0,
       "isFree": false,
-      "_fetchedAt": "2026-12-09T16:20:18.405Z"
+      "_fetchedAt": "2026-12-13T17:22:04.569Z"
     },
     {
       "id": "steam_557340",
@@ -390,7 +390,7 @@
       "price": "$19.99",
       "discount": 0,
       "isFree": false,
-      "_fetchedAt": "2026-12-09T16:20:18.876Z"
+      "_fetchedAt": "2026-12-13T17:22:04.985Z"
     },
     {
       "id": "steam_601150",
@@ -411,7 +411,7 @@
       "price": "$29.99",
       "discount": 0,
       "isFree": false,
-      "_fetchedAt": "2026-12-09T16:20:18.896Z"
+      "_fetchedAt": "2026-12-13T17:22:05.099Z"
     },
     {
       "id": "steam_690040",
@@ -433,7 +433,7 @@
       "price": "$24.99",
       "discount": 0,
       "isFree": false,
-      "_fetchedAt": "2026-12-09T16:20:19.288Z"
+      "_fetchedAt": "2026-12-13T17:22:05.400Z"
     },
     {
       "id": "steam_1029690",
@@ -455,13 +455,13 @@
       "price": "$49.99",
       "discount": 0,
       "isFree": false,
-      "_fetchedAt": "2026-12-09T16:20:19.321Z"
+      "_fetchedAt": "2026-12-13T17:22:05.473Z"
     },
     {
       "id": "steam_1091500",
       "title": "Cyberpunk 2077",
       "cover": "/assets/media/games/steam_1091500.jpg",
-      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg?t=1794474878",
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
       "link": "https://store.steampowered.com/app/1091500/",
       "status": "wishlist",
       "hours": 0,
@@ -473,16 +473,16 @@
       "developer": "CD PROJEKT RED",
       "description": "Cyberpunk 2077 — приключенческая ролевая игра с открытым миром, действие которой происходит в футуристическом мегаполисе Найт-Сити, где выше всего ценятся власть, роскошь и модификации тела.",
       "rank": "#1",
-      "price": "$17.99",
-      "discount": 70,
+      "price": "$59.99",
+      "discount": 0,
       "isFree": false,
-      "_fetchedAt": "2026-12-09T16:20:19.780Z"
+      "_fetchedAt": "2026-12-13T17:22:05.889Z"
     },
     {
       "id": "steam_2483190",
       "title": "Forza Horizon 6",
       "cover": "/assets/media/games/steam_2483190.jpg",
-      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/dc8c726b556e7721c4307e6734a7a573adc1c0e0/header_alt_assets_6.jpg?t=1796237970",
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1796963323",
       "link": "https://store.steampowered.com/app/2483190/",
       "status": "wishlist",
       "hours": 0,
@@ -499,7 +499,7 @@
       "price": "$69.99",
       "discount": 0,
       "isFree": false,
-      "_fetchedAt": "2026-12-09T16:20:19.751Z"
+      "_fetchedAt": "2026-12-13T17:22:06.216Z"
     }
   ]
 }
