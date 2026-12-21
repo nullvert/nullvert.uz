@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T09:34:00.930Z",
-  "total": 24,
+  "updatedAt": "2026-12-21T10:21:42.020Z",
+  "total": 19,
   "provider": "infinitebacklog",
   "accountRef": "nullvert",
   "items": [
@@ -326,73 +326,6 @@
       "_fetchedAt": "2026-12-17T09:33:58.552Z"
     },
     {
-      "id": "steam_257510",
-      "title": "The Talos Principle",
-      "cover": "/assets/media/games/steam_257510.jpg",
-      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257510/header.jpg?t=1744327639",
-      "link": "https://store.steampowered.com/app/257510/",
-      "status": "wishlist",
-      "hours": 0,
-      "platform": "PC",
-      "year": "2014",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Indie"
-      ],
-      "developer": "Croteam",
-      "description": "The Talos Principle - головоломка от первого лица в лучших традициях научно-философской фантастики. Разработана Croteam, создателями Serious Sam, в соавторстве с Томом Жубертом (FTL, The Swapper) и Йонасом Киратзесом (The Sea Will Claim Everything).",
-      "rank": "#2",
-      "price": "$29.99",
-      "discount": 0,
-      "isFree": false,
-      "_fetchedAt": "2026-12-17T09:33:58.928Z"
-    },
-    {
-      "id": "steam_322500",
-      "title": "SUPERHOT",
-      "cover": "/assets/media/games/steam_322500.jpg",
-      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322500/header.jpg?t=1726509130",
-      "link": "https://store.steampowered.com/app/322500/",
-      "status": "wishlist",
-      "hours": 0,
-      "platform": "PC",
-      "year": "2016",
-      "genres": [
-        "Action",
-        "Indie"
-      ],
-      "developer": "SUPERHOT Team",
-      "description": "SUPERHOT — это шутер от первого лица, где время движется только вместе с тобой. Здесь не будет восполняемой полоски здоровья. Не будет стратегически разбросанных боеприпасов. Только ты — один против всех, с голыми руками. Выхватывай оружие у падающих врагов, стреляй, руби и уворачивайся от пуль, как Нео.",
-      "rank": "#4",
-      "price": "$24.99",
-      "discount": 0,
-      "isFree": false,
-      "_fetchedAt": "2026-12-17T09:33:58.906Z"
-    },
-    {
-      "id": "steam_557340",
-      "title": "My Friend Pedro",
-      "cover": "/assets/media/games/steam_557340.jpg",
-      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/557340/header.jpg?t=1745954928",
-      "link": "https://store.steampowered.com/app/557340/",
-      "status": "wishlist",
-      "hours": 0,
-      "platform": "PC",
-      "year": "2019",
-      "genres": [
-        "Action",
-        "Indie"
-      ],
-      "developer": "DeadToast Entertainment",
-      "description": "My Friend Pedro — это жестокая смесь дружбы, фантазии и стремления уничтожить всех на своем пути по приказу разумного банана. Стратегическое использование раздельного прицеливания, замедленного движения и старого доброго вышибания окон позволяет выстраивать одну сногсшибательную боевую сцену за другой.",
-      "rank": "#5",
-      "price": "$19.99",
-      "discount": 0,
-      "isFree": false,
-      "_fetchedAt": "2026-12-17T09:33:59.263Z"
-    },
-    {
       "id": "steam_601150",
       "title": "Devil May Cry 5",
       "cover": "/assets/media/games/steam_601150.jpg",
@@ -408,32 +341,10 @@
       "developer": "CAPCOM Co., Ltd.",
       "description": "Лучший охотник на демонов возвращается в новом стильном боевике.",
       "rank": "#6",
-      "price": "$29.99",
-      "discount": 0,
+      "price": "$7.49",
+      "discount": 75,
       "isFree": false,
-      "_fetchedAt": "2026-12-17T09:33:59.511Z"
-    },
-    {
-      "id": "steam_690040",
-      "title": "SUPERHOT: MIND CONTROL DELETE",
-      "cover": "/assets/media/games/steam_690040.jpg",
-      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690040/header.jpg?t=1726508997",
-      "link": "https://store.steampowered.com/app/690040/",
-      "status": "wishlist",
-      "hours": 0,
-      "platform": "PC",
-      "year": "2020",
-      "genres": [
-        "Action",
-        "Indie"
-      ],
-      "developer": "SUPERHOT Team",
-      "description": "Третья игра в серии SUPERHOT, MIND CONTROL DELETE, подарит вам новые тайны мира SUPERHOT, новые сюжетные повороты и больше полюбившегося вам игрового процесса. Вас ждет танец разрушений в замедленной съемке — и насладиться им вы сможете дольше, чем когда-либо раньше.",
-      "rank": "#7",
-      "price": "$24.99",
-      "discount": 0,
-      "isFree": false,
-      "_fetchedAt": "2026-12-17T09:33:59.630Z"
+      "_fetchedAt": "2026-12-21T10:21:41.458Z"
     },
     {
       "id": "steam_1029690",
@@ -452,10 +363,10 @@
       "developer": "Rebellion",
       "description": "Легендарная серия Sniper Elite возвращается. 1944 год, Франция, Карл Фейрберн против проекта «Кракен». Лучшая в жанре симуляция снайперской стрельбы, новая камера убийств и интерактивные карты. Остановите нацистскую военную машину, пока она не перевернула ход войны!",
       "rank": "#3",
-      "price": "$49.99",
-      "discount": 0,
+      "price": "$4.99",
+      "discount": 90,
       "isFree": false,
-      "_fetchedAt": "2026-12-17T09:33:59.871Z"
+      "_fetchedAt": "2026-12-21T10:21:41.456Z"
     },
     {
       "id": "steam_1091500",
@@ -473,33 +384,10 @@
       "developer": "CD PROJEKT RED",
       "description": "Cyberpunk 2077 — приключенческая ролевая игра с открытым миром, действие которой происходит в футуристическом мегаполисе Найт-Сити, где выше всего ценятся власть, роскошь и модификации тела.",
       "rank": "#1",
-      "price": "$59.99",
-      "discount": 0,
+      "price": "$17.99",
+      "discount": 70,
       "isFree": false,
-      "_fetchedAt": "2026-12-17T09:33:59.982Z"
-    },
-    {
-      "id": "steam_2483190",
-      "title": "Forza Horizon 6",
-      "cover": "/assets/media/games/steam_2483190.jpg",
-      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1797379308",
-      "link": "https://store.steampowered.com/app/2483190/",
-      "status": "wishlist",
-      "hours": 0,
-      "platform": "PC",
-      "year": "2026",
-      "genres": [
-        "Racing",
-        "Simulator",
-        "Спорт"
-      ],
-      "developer": "Playground Games",
-      "description": "Исследуйте потрясающие пейзажи Японии за рулем любой из более чем 550 реальных машин и станьте настоящей легендой фестиваля Horizon в самом масштабном гоночном приключении в открытом мире.",
-      "rank": "#8",
-      "price": "$69.99",
-      "discount": 0,
-      "isFree": false,
-      "_fetchedAt": "2026-12-17T09:34:00.300Z"
+      "_fetchedAt": "2026-12-21T10:21:41.798Z"
     }
   ]
 }
