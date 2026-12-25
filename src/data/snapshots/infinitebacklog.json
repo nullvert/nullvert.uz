@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T10:21:42.020Z",
+  "updatedAt": "2026-12-25T10:09:41.855Z",
   "total": 19,
   "provider": "infinitebacklog",
   "accountRef": "nullvert",
@@ -344,7 +344,7 @@
       "price": "$7.49",
       "discount": 75,
       "isFree": false,
-      "_fetchedAt": "2026-12-21T10:21:41.458Z"
+      "_fetchedAt": "2026-12-25T10:09:41.089Z"
     },
     {
       "id": "steam_1029690",
@@ -366,7 +366,7 @@
       "price": "$4.99",
       "discount": 90,
       "isFree": false,
-      "_fetchedAt": "2026-12-21T10:21:41.456Z"
+      "_fetchedAt": "2026-12-25T10:09:41.073Z"
     },
     {
       "id": "steam_1091500",
@@ -387,7 +387,7 @@
       "price": "$17.99",
       "discount": 70,
       "isFree": false,
-      "_fetchedAt": "2026-12-21T10:21:41.798Z"
+      "_fetchedAt": "2026-12-25T10:09:41.574Z"
     }
   ]
 }
