@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T10:09:38.499Z",
+  "updatedAt": "2026-12-29T10:42:54.006Z",
   "total": 42,
   "provider": "anilist",
   "accountRef": "nullvert",
@@ -433,7 +433,7 @@
       "title": "Your Name.",
       "status": "completed",
       "rating": 9,
-      "communityRating": 86,
+      "communityRating": 85,
       "progress": {
         "watched": 1,
         "total": 1
@@ -543,7 +543,7 @@
       "title": "Josee, the Tiger and the Fish",
       "status": "completed",
       "rating": 9,
-      "communityRating": 83,
+      "communityRating": 82,
       "progress": {
         "watched": 1,
         "total": 1
