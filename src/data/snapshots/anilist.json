@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T10:42:54.006Z",
+  "updatedAt": "2027-01-01T10:53:24.095Z",
   "total": 42,
   "provider": "anilist",
   "accountRef": "nullvert",
@@ -10,7 +10,7 @@
       "title": "No Game, No Life",
       "status": "completed",
       "rating": 8.2,
-      "communityRating": 77,
+      "communityRating": 76,
       "progress": {
         "watched": 12,
         "total": 12
@@ -175,7 +175,7 @@
       "title": "Puella Magi Madoka Magica the Movie -Rebellion-",
       "status": "completed",
       "rating": 9,
-      "communityRating": 84,
+      "communityRating": 85,
       "progress": {
         "watched": 1,
         "total": 1
@@ -681,7 +681,7 @@
       "title": "Yamada's First Time: B Gata H Kei",
       "status": "planned",
       "rating": 0,
-      "communityRating": 64,
+      "communityRating": 63,
       "progress": {
         "watched": 0,
         "total": 12
@@ -764,7 +764,7 @@
       "title": "I Can't Understand What My Husband Is Saying",
       "status": "planned",
       "rating": 0,
-      "communityRating": 70,
+      "communityRating": 69,
       "progress": {
         "watched": 0,
         "total": 13
@@ -846,7 +846,7 @@
       "title": "One Week Friends",
       "status": "planned",
       "rating": 0,
-      "communityRating": 73,
+      "communityRating": 72,
       "progress": {
         "watched": 0,
         "total": 12

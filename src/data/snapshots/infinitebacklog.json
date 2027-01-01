@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T10:42:57.199Z",
-  "total": 19,
+  "updatedAt": "2027-01-01T10:53:27.570Z",
+  "total": 21,
   "provider": "infinitebacklog",
   "accountRef": "nullvert",
   "items": [
@@ -326,27 +326,6 @@
       "_fetchedAt": "2026-12-17T09:33:58.552Z"
     },
     {
-      "id": "steam_601150",
-      "title": "Devil May Cry 5",
-      "cover": "/assets/media/games/steam_601150.jpg",
-      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/601150/header.jpg?t=1790215341",
-      "link": "https://store.steampowered.com/app/601150/",
-      "status": "wishlist",
-      "hours": 0,
-      "platform": "PC",
-      "year": "2019",
-      "genres": [
-        "Action"
-      ],
-      "developer": "CAPCOM Co., Ltd.",
-      "description": "Лучший охотник на демонов возвращается в новом стильном боевике.",
-      "rank": "#6",
-      "price": "$7.49",
-      "discount": 75,
-      "isFree": false,
-      "_fetchedAt": "2026-12-29T10:42:56.532Z"
-    },
-    {
       "id": "steam_1029690",
       "title": "Sniper Elite 5",
       "cover": "/assets/media/games/steam_1029690.jpg",
@@ -362,11 +341,11 @@
       ],
       "developer": "Rebellion",
       "description": "Легендарная серия Sniper Elite возвращается. 1944 год, Франция, Карл Фейрберн против проекта «Кракен». Лучшая в жанре симуляция снайперской стрельбы, новая камера убийств и интерактивные карты. Остановите нацистскую военную машину, пока она не перевернула ход войны!",
-      "rank": "#3",
+      "rank": "#4",
       "price": "$4.99",
       "discount": 90,
       "isFree": false,
-      "_fetchedAt": "2026-12-29T10:42:56.522Z"
+      "_fetchedAt": "2027-01-01T10:53:26.265Z"
     },
     {
       "id": "steam_1091500",
@@ -383,11 +362,76 @@
       ],
       "developer": "CD PROJEKT RED",
       "description": "Cyberpunk 2077 — приключенческая ролевая игра с открытым миром, действие которой происходит в футуристическом мегаполисе Найт-Сити, где выше всего ценятся власть, роскошь и модификации тела.",
-      "rank": "#1",
+      "rank": "#5",
       "price": "$17.99",
       "discount": 70,
       "isFree": false,
-      "_fetchedAt": "2026-12-29T10:42:56.941Z"
+      "_fetchedAt": "2027-01-01T10:53:26.275Z"
+    },
+    {
+      "id": "steam_557340",
+      "title": "My Friend Pedro",
+      "cover": "/assets/media/games/steam_557340.jpg",
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/557340/header.jpg?t=1745954928",
+      "link": "https://store.steampowered.com/app/557340/",
+      "status": "wishlist",
+      "hours": 0,
+      "platform": "PC",
+      "year": "2019",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "developer": "DeadToast Entertainment",
+      "description": "My Friend Pedro — это жестокая смесь дружбы, фантазии и стремления уничтожить всех на своем пути по приказу разумного банана. Стратегическое использование раздельного прицеливания, замедленного движения и старого доброго вышибания окон позволяет выстраивать одну сногсшибательную боевую сцену за другой.",
+      "rank": "#1",
+      "price": "$3.99",
+      "discount": 80,
+      "isFree": false,
+      "_fetchedAt": "2027-01-01T10:53:26.706Z"
+    },
+    {
+      "id": "steam_501590",
+      "title": "Bulletstorm: Full Clip Edition",
+      "cover": "/assets/media/games/steam_501590.jpg",
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501590/header.jpg?t=1782157737",
+      "link": "https://store.steampowered.com/app/501590/",
+      "status": "wishlist",
+      "hours": 0,
+      "platform": "PC",
+      "year": "2017",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "developer": "People Can Fly",
+      "description": "Вы — Грейсон Хант. После крушения корабля вы оказались на заброшенной планете-курорте Стигия и должны сделать выбор: спасаться или отомстить предателю.",
+      "rank": "#2",
+      "price": "$3.99",
+      "discount": 90,
+      "isFree": false,
+      "_fetchedAt": "2027-01-01T10:53:26.727Z"
+    },
+    {
+      "id": "steam_1939970",
+      "title": "Nobody Wants to Die",
+      "cover": "/assets/media/games/steam_1939970.jpg",
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1939970/6190f0d2c8d27ccedf921e70b373a8a82c7a4ec8/header.jpg?t=1780926708",
+      "link": "https://store.steampowered.com/app/1939970/",
+      "status": "wishlist",
+      "hours": 0,
+      "platform": "PC",
+      "year": "2024",
+      "genres": [
+        "Adventure"
+      ],
+      "developer": "Critical Hit Games",
+      "description": "Добро пожаловать в мрачный Нью-Йорк 2329 года, где люди обрели великий дар — бессмертие, за которое нужно платить. В этой интерактивной нуарной истории вам предстоит стать детективом Джеймсом Карра, который идёт на крупный риск, чтобы поймать серийного убийцу, устроившего охоту на элиту города.",
+      "rank": "#3",
+      "price": "$2.49",
+      "discount": 90,
+      "isFree": false,
+      "_fetchedAt": "2027-01-01T10:53:27.124Z"
     }
   ]
 }
